@@ -159,7 +159,7 @@ Potential future integrations:
 ## Repository Structure
 
 ```text
-human-dashboard/
+PhysioCast/
 │
 ├── docs/
 │   ├── proposal.md
